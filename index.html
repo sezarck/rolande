@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAKOUTEU KENGNE ROLANDE EXTRELA | Portfolio Génie Logiciel</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            purple: '#6C63FF',
+                            dark: '#0F172A',
+                            slate: '#64748b',
+                            bg: '#F8FAFC',
+                            green: '#22c55e'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; letter-spacing: -0.03em; }
+        .glass-header { background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(12px); }
+        .card-shadow { transition: all 0.3s ease; border: 1px solid #e2e8f0; }
+        .card-shadow:hover { transform: translateY(-5px); border-color: #6C63FF; box-shadow: 0 20px 25px -5px rgb(108 99 255 / 0.15); }
+
+        .profile-frame {
+            position: relative;
+        }
+        .profile-frame::before {
+            content: '';
+            position: absolute;
+            inset: -8px;
+            border-radius: 2rem;
+            background: linear-gradient(135deg, #6C63FF 0%, #0F172A 100%);
+            z-index: 0;
+        }
+        .profile-frame img {
+            position: relative;
+            z-index: 1;
+            border-radius: 1.5rem;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top center;
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(24px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+        .fade-up { animation: fadeUp 0.7s ease both; }
+        .fade-up-1 { animation-delay: 0.1s; }
+        .fade-up-2 { animation-delay: 0.25s; }
+        .fade-up-3 { animation-delay: 0.4s; }
+
+        .skill-bar { transition: width 1.2s cubic-bezier(.4,0,.2,1); }
+    </style>
+</head>
+<body class="bg-white text-slate-900 selection:bg-brand-purple selection:text-white">
+
+    <header class="fixed top-0 w-full glass-header z-50 border-b border-slate-100">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-brand-dark rounded-xl flex items-center justify-center text-white font-black text-xs">RE</div>
+                <span class="font-extrabold text-sm uppercase tracking-tighter hidden sm:block">Rolande <span class="text-brand-purple">Extrela</span></span>
+            </div>
+            <div class="hidden lg:flex gap-8 font-bold text-[10px] uppercase tracking-widest text-slate-500">
+                <a href="#services" class="hover:text-brand-purple transition-colors">Services</a>
+                <a href="#competences" class="hover:text-brand-purple transition-colors">Compétences</a>
+                <a href="#projets" class="hover:text-brand-purple transition-colors">Projets</a>
+                <a href="#contact" class="hover:text-brand-purple transition-colors">Contact</a>
+            </div>
+            <a href="cv-rolande.pdf" download class="px-5 py-2.5 bg-brand-purple text-white rounded-lg text-[10px] font-black tracking-widest shadow-lg shadow-brand-purple/20 hover:bg-opacity-90 transition-all">CV PDF</a>
+        </nav>
+    </header>
+
+    <section class="pt-40 pb-20 bg-brand-bg overflow-hidden">
+        <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <p class="fade-up fade-up-1 text-[11px] font-black uppercase tracking-widest text-brand-purple mb-4">Étudiante • IUGET Génie Logiciel</p>
+                <h1 class="fade-up fade-up-1 text-5xl lg:text-7xl font-extrabold leading-[1.1] mb-6">
+                    L'ingénierie <br><span class="text-brand-purple">Logicielle</span><br> à l'IUGET.
+                </h1>
+                <p class="fade-up fade-up-2 text-lg text-slate-600 mb-10 max-w-lg">
+                    Bonjour, je suis <strong>MAKOUTEU KENGNE ROLANDE EXTRELA</strong>. J'étudie à l'<strong>IUGET</strong> et je transforme des besoins complexes en solutions numériques performantes.
+                </p>
+                <div class="fade-up fade-up-3 flex gap-4 flex-wrap">
+                    <a href="#projets" class="px-8 py-4 bg-brand-dark text-white rounded-xl font-bold shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all">Voir mes travaux</a>
+                    <a href="#contact" class="px-8 py-4 bg-white border border-slate-200 rounded-xl font-bold hover:border-brand-purple transition-all">Me contacter</a>
+                </div>
+            </div>
+
+            <div class="relative flex justify-center fade-up fade-up-2">
+                <div class="profile-frame w-72 h-96 lg:w-80 lg:h-[420px]">
+                    <img src="IMG_3563.jpg" alt="Rolande Extrela – Étudiante IUGET Génie Logiciel">
+                </div>
+                <div class="absolute bottom-6 -left-4 bg-white rounded-2xl shadow-xl px-5 py-3 flex items-center gap-3 border border-slate-100">
+                    <span class="text-2xl">🎓</span>
+                    <div>
+                        <p class="text-[10px] text-slate-400 font-bold uppercase tracking-widest">Formation</p>
+                        <p class="text-sm font-extrabold text-brand-dark">IUGET · Génie Logiciel</p>
+                    </div>
+                </div>
+                <div class="absolute top-6 -right-4 bg-brand-purple rounded-2xl shadow-xl px-5 py-3 text-white">
+                    <p class="text-[10px] font-bold uppercase tracking-widest">Cisco</p>
+                    <p class="text-sm font-extrabold">Certifiée ✅</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-extrabold mb-12 text-center uppercase tracking-tighter">Mes Services</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 bg-white card-shadow rounded-2xl">
+                    <div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-lg flex items-center justify-center mb-6 text-2xl">💻</div>
+                    <h3 class="text-xl font-bold mb-4">Dév. Applicatif</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Conception de logiciels sur mesure en Langage C, optimisés pour la gestion de données et la performance système.</p>
+                </div>
+                <div class="p-8 bg-white card-shadow rounded-2xl">
+                    <div class="w-12 h-12 bg-green-50 text-green-600 rounded-lg flex items-center justify-center mb-6 text-2xl">📊</div>
+                    <h3 class="text-xl font-bold mb-4">Data Analyse</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Création de tableaux de bord automatisés sous Excel pour le suivi financier et l'aide à la décision.</p>
+                </div>
+                <div class="p-8 bg-white card-shadow rounded-2xl">
+                    <div class="w-12 h-12 bg-orange-50 text-orange-600 rounded-lg flex items-center justify-center mb-6 text-2xl">🌐</div>
+                    <h3 class="text-xl font-bold mb-4">Infra Réseau</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Configuration de base et sécurisation des réseaux informatiques (Certifiée Cisco Networking Academy).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="competences" class="py-24 bg-brand-dark text-white rounded-[3rem] mx-4">
+        <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="text-4xl font-extrabold mb-8 uppercase tracking-tighter">Compétences <br>Techniques</h2>
+                <div class="space-y-6">
+                    <div>
+                        <div class="flex justify-between mb-2"><span class="font-bold">Langage C / Algorithmique</span><span>90%</span></div>
+                        <div class="w-full bg-slate-800 h-2 rounded-full">
+                            <div class="bg-brand-purple h-full rounded-full skill-bar" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2"><span class="font-bold">Microsoft Excel &amp; VBA</span><span>85%</span></div>
+                        <div class="w-full bg-slate-800 h-2 rounded-full">
+                            <div class="bg-brand-green h-full rounded-full skill-bar" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2"><span class="font-bold">Réseaux Cisco</span><span>75%</span></div>
+                        <div class="w-full bg-slate-800 h-2 rounded-full">
+                            <div class="bg-blue-400 h-full rounded-full skill-bar" style="width: 75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <a href="certificat-cisco-1.pdf" download class="group p-6 bg-white/5 border border-white/10 rounded-2xl flex flex-col items-center hover:bg-brand-purple transition-all cursor-pointer">
+                    <span class="text-3xl mb-3 group-hover:scale-110 transition-transform">📜</span>
+                    <span class="text-[10px] font-bold uppercase tracking-widest text-center mb-4">Cisco Networking Academy</span>
+                    <div class="px-4 py-2 bg-white/10 rounded-lg text-[9px] font-black uppercase group-hover:bg-white group-hover:text-brand-purple transition-colors">Télécharger PDF</div>
+                </a>
+                <a href="certificat-cybersecurity.pdf" download class="group p-6 bg-white/5 border border-white/10 rounded-2xl flex flex-col items-center hover:bg-brand-purple transition-all cursor-pointer">
+                    <span class="text-3xl mb-3 group-hover:scale-110 transition-transform">🛡️</span>
+                    <span class="text-[10px] font-bold uppercase tracking-widest text-center mb-4">Cybersecurity Essentials</span>
+                    <div class="px-4 py-2 bg-white/10 rounded-lg text-[9px] font-black uppercase group-hover:bg-white group-hover:text-brand-purple transition-colors">Télécharger PDF</div>
+                </a>
+            </div>
+
+            <div class="col-span-full pt-12 fade-up fade-up-3 text-center">
+                <a href="certificats.html" class="mx-auto flex items-center justify-center gap-3 px-12 py-6 bg-white/20 border-2 border-white/30 rounded-2xl font-bold text-lg text-white shadow-xl backdrop-blur-sm hover:bg-brand-purple hover:border-brand-purple hover:shadow-2xl hover:-translate-y-2 transition-all group max-w-max">
+                    <span class="text-2xl group-hover:-translate-x-1 transition-transform">📜</span>
+                Voir mes 9 certificats Cisco
+                    <svg class="w-6 h-6 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="projets" class="py-24">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-extrabold mb-12 uppercase tracking-tighter">Projets à l'IUGET</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="group">
+                    <div class="overflow-hidden rounded-3xl mb-6 bg-slate-100">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" alt="Gestion de Scolarité IUGET" class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <span class="text-xs font-bold text-brand-purple uppercase tracking-widest">Logiciel Système</span>
+                    <h3 class="text-2xl font-bold mt-2 mb-4">Gestion de Scolarité IUGET</h3>
+                    <p class="text-slate-500 leading-relaxed">Développement d'un programme en C permettant l'enregistrement des notes et le calcul des moyennes.</p>
+                </div>
+                <div class="group">
+                    <div class="overflow-hidden rounded-3xl mb-6 bg-slate-100">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Analyse de Flux Financiers" class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <span class="text-xs font-bold text-brand-green uppercase tracking-widest">Data Management</span>
+                    <h3 class="text-2xl font-bold mt-2 mb-4">Analyse de Flux Financiers</h3>
+                    <p class="text-slate-500 leading-relaxed">Modélisation de données sous Excel avec automatisation des bilans mensuels.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="py-20 bg-slate-50 border-t border-slate-100">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-extrabold mb-6 uppercase tracking-tighter">Travaillons ensemble</h2>
+            <p class="text-slate-500 mb-10 max-w-lg mx-auto italic underline decoration-brand-purple">
+                Actuellement en formation à l'<strong>IUGET</strong>, je suis ouverte aux stages et projets collaboratifs.
+            </p>
+            <div class="flex justify-center gap-6 mb-16">
+                <a href="mailto:extrelamakouteu@icloud.com" class="px-8 py-4 bg-brand-dark text-white rounded-xl font-bold hover:shadow-2xl hover:-translate-y-1 transition-all">✉️ Envoyer un Mail</a>
+            </div>
+            <div class="pt-10 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center gap-6">
+                <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">© 2026 Rolande Extrela • IUGET Génie Logiciel</p>
+                <div class="flex gap-8 text-[10px] font-bold uppercase tracking-widest text-brand-dark">
+                    <a href="#" class="hover:text-brand-purple transition-colors">LinkedIn</a>
+                    <a href="https://github.com/makouteuextrela-glitch" class="hover:text-brand-purple transition-colors">GitHub</a>
+                    <a href="https://www.iuget.cm" class="hover:text-brand-purple transition-colors">IUGET Web</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

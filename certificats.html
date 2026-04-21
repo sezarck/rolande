@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Certificats | Rolande Extrela | Portfolio Génie Logiciel</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            purple: '#6C63FF',
+                            dark: '#0F172A',
+                            slate: '#64748b',
+                            bg: '#F8FAFC',
+                            green: '#22c55e'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; letter-spacing: -0.03em; }
+        .glass-header { background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(12px); }
+        .card-shadow { transition: all 0.3s ease; border: 1px solid #e2e8f0; }
+        .card-shadow:hover { transform: translateY(-5px); border-color: #6C63FF; box-shadow: 0 20px 25px -5px rgb(108 99 255 / 0.15); }
+
+        .profile-frame {
+            position: relative;
+        }
+        .profile-frame::before {
+            content: '';
+            position: absolute;
+            inset: -8px;
+            border-radius: 2rem;
+            background: linear-gradient(135deg, #6C63FF 0%, #0F172A 100%);
+            z-index: 0;
+        }
+        .profile-frame img {
+            position: relative;
+            z-index: 1;
+            border-radius: 1.5rem;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top center;
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(24px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+        .fade-up { animation: fadeUp 0.7s ease both; }
+        .fade-up-1 { animation-delay: 0.1s; }
+        .fade-up-2 { animation-delay: 0.25s; }
+        .fade-up-3 { animation-delay: 0.4s; }
+
+        .skill-bar { transition: width 1.2s cubic-bezier(.4,0,.2,1); }
+
+        .cert-card { background: rgba(255,255,255,0.95); backdrop-filter: blur(12px); }
+        .cert-card:hover { background: white; }
+    </style>
+</head>
+<body class="bg-white text-slate-900 selection:bg-brand-purple selection:text-white">
+
+    <header class="fixed top-0 w-full glass-header z-50 border-b border-slate-100">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <a href="index.html" class="text-brand-purple hover:scale-110 transition-transform">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                </a>
+                <div class="w-10 h-10 bg-brand-dark rounded-xl flex items-center justify-center text-white font-black text-xs">RE</div>
+                <span class="font-extrabold text-sm uppercase tracking-tighter hidden sm:block">Rolande <span class="text-brand-purple">Extrela</span></span>
+            </div>
+            <div class="hidden lg:flex gap-8 font-bold text-[10px] uppercase tracking-widest text-slate-500">
+                <a href="index.html#services" class="hover:text-brand-purple transition-colors">Services</a>
+                <a href="index.html#competences" class="hover:text-brand-purple transition-colors">Compétences</a>
+                <a href="index.html#projets" class="hover:text-brand-purple transition-colors">Projets</a>
+                <a href="index.html#contact" class="hover:text-brand-purple transition-colors">Contact</a>
+            </div>
+            <a href="cv-rolande.pdf" download class="px-5 py-2.5 bg-brand-purple text-white rounded-lg text-[10px] font-black tracking-widest shadow-lg shadow-brand-purple/20 hover:bg-opacity-90 transition-all">CV PDF</a>
+        </nav>
+    </header>
+
+    <section class="pt-40 pb-20 bg-brand-bg overflow-hidden">
+        <div class="container mx-auto px-6 text-center">
+            <p class="fade-up text-[11px] font-black uppercase tracking-widest text-brand-purple mb-4">Cisco Networking Academy</p>
+            <h1 class="fade-up text-5xl lg:text-7xl font-extrabold leading-[1.1] mb-6">
+                Mes 9 <br><span class="text-brand-purple">Certificats</span>
+            </h1>
+            <p class="fade-up text-lg text-slate-600 mb-10 max-w-2xl mx-auto">
+                Téléchargez mes certifications officielles en format PDF. <strong>Certifiée Cisco Networking Academy</strong> et plus encore.
+            </p>
+        </div>
+    </section>
+
+    <section class="py-24">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+                <a href="Computer_Hardware_Basics_certificate_makouteuextrela-gmail-com_574f9464-1c69-4e0f-a41f-555b2706275d.pdf" download class="group p-10 cert-card card-shadow rounded-3xl flex flex-col items-center text-center hover:shadow-2xl transition-all cursor-pointer border border-slate-200 fade-up fade-up-1">
+                    <span class="text-5xl mb-6 group-hover:scale-110 transition-transform">🖥️</span>
+                    <h3 class="text-2xl font-bold mb-4">Hardware Basics Cisco</h3>
+                    <p class="text-slate-500 mb-8">Fondamentaux du matériel informatique Cisco Networking Academy.</p>
+                    <div class="px-6 py-3 bg-brand-purple text-white rounded-xl font-bold uppercase text-sm tracking-wider shadow-lg hover:shadow-xl transition-all">📥 Télécharger PDF</div>
+                </a>
+                <a href="CSS_Essentials_certificate_makouteuextrela-gmail-com_15841534-821f-42ac-85f1-428740538f3e.pdf" download class="group p-10 cert-card card-shadow rounded-3xl flex flex-col items-center text-center hover:shadow-2xl transition-all cursor-pointer border border-slate-200 fade-up fade-up-2">
+                    <span class="text-5xl mb-6 group-hover:scale-110 transition-transform">🎨</span>
+                    <h3 class="text-2xl font-bold mb-4">CSS Essentials</h3>
+                    <p class="text-slate-500 mb-8">Fondamentaux CSS pour le développement web moderne.</p>
+                    <div class="px-6 py-3 bg-brand-purple text-white rounded-xl font-bold uppercase text-sm tracking-wider shadow-lg hover:shadow-xl transition-all">📥 Télécharger PDF</div>
+                </a>
+                <a href="English_for_IT_1_certificate_makouteuextrela-gmail-com_939d03fc-1211-4842-b2c1-122b73190513.pdf" download class="group p-10 cert-card card-shadow rounded-3xl flex flex-col items-center text-center hover:shadow-2xl transition-all cursor-pointer border border-slate-200 fade-up fade-up-3">
+                    <span class="text-5xl mb-6 group-hover:scale-110 transition-transform">🇺🇸</span>
+                    <h3 class="text-2xl font-bold mb-4">English for IT 1</h3>
+                    <p class="text-slate-500 mb-8">Anglais technique pour l'informatique niveau 1 Cisco.</p>
+                    <div class="px-6 py-3 bg-brand-purple text-white rounded-xl font-bold uppercase text-sm tracking-wider shadow-lg hover:shadow-xl transition-all">📥 Télécharger PDF</div>
+                </a>
+                <a href="English_for_IT_2_certificate_makouteuextrela-gmail-com_15dfa7a5-f163-4489-bf0a-ca7afb02bc.pdf" download class="group p-10 cert-card card-shadow rounded-3xl flex flex-col items-center text-center hover:shadow-2xl transition-all cursor-pointer border border-slate-200 fade-up fade-up-1">
+                    <span class="text-5xl mb-6 group-hover:scale-110 transition-transform">🇺🇸</span>
+                    <h3 class="text-2xl font-bold mb-4">English for IT 2</h3>
+                    <p class="text-slate-500 mb-8">Anglais technique pour l'informatique niveau 2 Cisco.</p>
+                    <div class="px-6 py-3 bg-brand-purple text-white rounded-xl font-bold uppercase text-sm tracking-wider shadow-lg hover:shadow-xl transition-all">📥 Télécharger PDF</div>
+                </a>
+                <a href="HTML_Essentials_certificate_makouteuextrela-gmail-com_331c8085-35e2-47d8-8091-35bb225ce16a.pdf" download class="group p-10 cert-card card-shadow rounded-3xl flex flex-col items-center text-center hover:shadow-2xl transition-all cursor-pointer border border-slate-200 fade-up fade-up-2">
+                    <span class="text-5xl mb-6 group-hover:scale-110 transition-transform">🔖</span>
+                    <h3 class="text-2xl font-bold mb-4">HTML Essentials</h3>
+                    <p class="text-slate-500 mb-8">Fondamentaux HTML pour structurer le web.</p>
+                    <div class="px-6 py-3 bg-brand-purple text-white rounded-xl font-bold uppercase text-sm tracking-wider shadow-lg hover:shadow-xl transition-all">📥 Télécharger PDF</div>
+                </a>
+                <a href="Introduction_to_Cybersecurity_certificate_makouteuextrela-gmail-com_52a4d8b8-84be-482e-b1bd-68adb3eb8a8c.pdf" download class="group p-10 cert-card card-shadow rounded-3xl flex flex-col items-center text-center hover:shadow-2xl transition-all cursor-pointer border border-slate-200 fade-up fade-up-3">
+                    <span class="text-5xl mb-6 group-hover:scale-110 transition-transform">🔒</span>
+                    <h3 class="text-2xl font-bold mb-4">Intro Cybersecurity</h3>
+                    <p class="text-slate-500 mb-8">Introduction à la cybersécurité Cisco Networking Academy.</p>
+                    <div class="px-6 py-3 bg-brand-purple text-white rounded-xl font-bold uppercase text-sm tracking-wider shadow-lg hover:shadow-xl transition-all">📥 Télécharger PDF</div>
+                </a>
+                <a href="IT_Customer_Support_Basics_certificate_makouteuextrela-gmail-com_cf53a750-281c-4f7e-b6e2-eae38b9c8f90.pdf" download class="group p-10 cert-card card-shadow rounded-3xl flex flex-col items-center text-center hover:shadow-2xl transition-all cursor-pointer border border-slate-200 fade-up">
+                    <span class="text-5xl mb-6 group-hover:scale-110 transition-transform">🛠️</span>
+                    <h3 class="text-2xl font-bold mb-4">IT Customer Support</h3>
+                    <p class="text-slate-500 mb-8">Support client informatique de base Cisco.</p>
+                    <div class="px-6 py-3 bg-brand-purple text-white rounded-xl font-bold uppercase text-sm tracking-wider shadow-lg hover:shadow-xl transition-all">📥 Télécharger PDF</div>
+                </a>
+                <a href="JavaScript_Essentials_1_certificate_makouteuextrela-gmail-com_77c2da32-1d29-42ba-9736-9304e985c2fc.pdf" download class="group p-10 cert-card card-shadow rounded-3xl flex flex-col items-center text-center hover:shadow-2xl transition-all cursor-pointer border border-slate-200 fade-up fade-up-1">
+                    <span class="text-5xl mb-6 group-hover:scale-110 transition-transform">⚡</span>
+                    <h3 class="text-2xl font-bold mb-4">JavaScript Essentials 1</h3>
+                    <p class="text-slate-500 mb-8">Fondamentaux JavaScript pour le développement interactif.</p>
+                    <div class="px-6 py-3 bg-brand-purple text-white rounded-xl font-bold uppercase text-sm tracking-wider shadow-lg hover:shadow-xl transition-all">📥 Télécharger PDF</div>
+                </a>
+            </div>
+            <div class="text-center">
+                <p class="text-slate-500 text-lg mb-4">Copiez vos certificats PDF dans ce dossier pour les rendre téléchargeables.</p>
+                <a href="index.html" class="inline-flex items-center gap-2 px-8 py-4 bg-brand-dark text-white rounded-xl font-bold hover:shadow-2xl hover:-translate-y-1 transition-all">
+                    ← Retour au Portfolio
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-20 bg-slate-50 border-t border-slate-100">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-extrabold mb-6 uppercase tracking-tighter">Travaillons ensemble</h2>
+            <p class="text-slate-500 mb-10 max-w-lg mx-auto italic underline decoration-brand-purple">
+                Actuellement en formation à l'<strong>IUGET</strong>, je suis ouverte aux stages et projets collaboratifs.
+            </p>
+            <div class="flex justify-center gap-6 mb-16">
+                <a href="mailto:votre-email@exemple.com" class="px-8 py-4 bg-brand-dark text-white rounded-xl font-bold hover:shadow-2xl hover:-translate-y-1 transition-all">✉️ Envoyer un Mail</a>
+            </div>
+            <div class="pt-10 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center gap-6">
+                <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">© 2026 Rolande Extrela • IUGET Génie Logiciel</p>
+                <div class="flex gap-8 text-[10px] font-bold uppercase tracking-widest text-brand-dark">
+                    <a href="#" class="hover:text-brand-purple transition-colors">LinkedIn</a>
+                    <a href="#" class="hover:text-brand-purple transition-colors">GitHub</a>
+                    <a href="#" class="hover:text-brand-purple transition-colors">IUGET Web</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
